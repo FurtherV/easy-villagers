@@ -10,6 +10,7 @@ public class ClientConfig extends ConfigBase {
     public final ForgeConfigSpec.EnumValue<CycleTradesButtonLocation> cycleTradesButtonLocation;
     public final ForgeConfigSpec.BooleanValue renderBlockContents;
     public final ForgeConfigSpec.IntValue blockRenderDistance;
+    public final ForgeConfigSpec.ConfigValue<String> targetEnchantmentId;
 
     public ClientConfig(ForgeConfigSpec.Builder builder) {
         super(builder);
@@ -30,6 +31,9 @@ public class ClientConfig extends ConfigBase {
         blockRenderDistance = builder
                 .comment("The distance in blocks at which the block contents are rendered", "This has no effect if 'render_block_contents' is disabled")
                 .defineInRange("villager.block_render_distance", 32, 1, 256);
+        targetEnchantmentId = builder
+                .comment("Enchantment ID for Librarian Auto Cycle.")
+                .define("villager.target_enchantment_id", "");
     }
 
     public enum CycleTradesButtonLocation {

@@ -7,6 +7,15 @@ plugins {
     id 'mod-update' version "${mod_update_version}"
 }
 
+repositories {
+    maven {
+        url = "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+}
+
 apply from: "https://raw.githubusercontent.com/henkelmax/mod-gradle-scripts/${mod_gradle_script_version}/mod.gradle"
 
 dependencies {
@@ -17,6 +26,7 @@ dependencies {
     implementation fg.deobf("maven.modrinth:jei:${jei_version}")
     implementation fg.deobf("maven.modrinth:the-one-probe:${theoneprobe_version}")
     implementation fg.deobf("maven.modrinth:jade:${jade_version}")
+    implementation fg.deobf("curse.maven:configured-457570:5180900")
 }
 
 processResources {

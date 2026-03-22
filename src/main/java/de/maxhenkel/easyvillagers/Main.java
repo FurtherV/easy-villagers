@@ -8,6 +8,7 @@ import de.maxhenkel.easyvillagers.gui.Containers;
 import de.maxhenkel.easyvillagers.integration.IMC;
 import de.maxhenkel.easyvillagers.items.ModItems;
 import de.maxhenkel.easyvillagers.net.MessageCycleTrades;
+import de.maxhenkel.easyvillagers.net.MessageCycleTradesUntil;
 import de.maxhenkel.easyvillagers.net.MessagePickUpVillager;
 import de.maxhenkel.easyvillagers.net.MessageSelectTrade;
 import de.maxhenkel.easyvillagers.net.MessageVillagerParticles;
@@ -71,6 +72,7 @@ public class Main {
         CommonRegistry.registerMessage(SIMPLE_CHANNEL, 1, MessagePickUpVillager.class);
         CommonRegistry.registerMessage(SIMPLE_CHANNEL, 2, MessageSelectTrade.class);
         CommonRegistry.registerMessage(SIMPLE_CHANNEL, 3, MessageCycleTrades.class);
+        CommonRegistry.registerMessage(SIMPLE_CHANNEL, 4, MessageCycleTradesUntil.class);
     }
 
     @OnlyIn(Dist.CLIENT)
